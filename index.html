@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>100 Mexicanos Dijeron</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="board">
+    <h1 id="question">Cargando...</h1>
+    <div id="answers"></div>
+
+    <div id="status">
+      <span id="turnLabel">Turno: Equipo A</span>
+      <span id="poolLabel">Puntos en juego: 0</span>
+      <span id="modeLabel"></span>
+    </div>
+
+    <div id="controls">
+      <select id="themeSelect" onchange="changeTheme()">
+        <option value="">Elige un tema</option>
+      </select>
+
+      <div class="team">
+        <span>Equipo A: <b id="scoreA">0</b></span>
+        <span id="strikesA">-</span>
+        <button onclick="addStrike('A')">X</button>
+      </div>
+      <div class="team">
+        <span>Equipo B: <b id="scoreB">0</b></span>
+        <span id="strikesB">-</span>
+        <button onclick="addStrike('B')">X</button>
+      </div>
+      <button onclick="startListening()" id="micBtn">Escuchar</button>
+      <button onclick="speakQuestion()" id="speakBtn">Leer pregunta</button>
+      <button onclick="nextQuestion()">Siguiente pregunta</button>
+      <button onclick="resetGame()">Reiniciar juego</button>
+    </div>
+
+    <div id="voiceStatus"></div>
+  </div>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

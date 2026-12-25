@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b1a4a;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#board {
+  width: 92%;
+  max-width: 960px;
+  text-align: center;
+}
+
+#question {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ffd700;
+}
+
+#answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.answer {
+  background: #1e3a8a;
+  border: 3px solid #ffd700;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.answer.revealed {
+  background: #ffd700;
+  color: #0b1a4a;
+  font-weight: bold;
+  cursor: default;
+}
+
+#status {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 14px;
+  font-size: 1.05rem;
+  flex-wrap: wrap;
+}
+
+#turnLabel { color: #7dd3fc; font-weight: bold; }
+#poolLabel { color: #fca5a5; font-weight: bold; }
+#modeLabel { color: #f472b6; font-weight: bold; }
+
+#controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.team {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.06);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.team button {
+  background: #e11d48;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#controls > button {
+  background: #22c55e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#controls > button:last-child {
+  background: #64748b;
+}
+
+.strike-mark { color: #e11d48; font-weight: bold; margin-left: 4px; }
+
+#themeSelect {
+  background: #1e3a8a;
+  color: white;
+  border: 2px solid #ffd700;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#voiceStatus {
+  margin-top: 12px;
+  font-size: 1rem;
+  color: #7dd3fc;
+  min-height: 1.4em;
+}
+
+#micBtn.listening {
+  background: #f59e0b !important;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
